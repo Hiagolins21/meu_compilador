@@ -140,75 +140,33 @@ public interface MinhaLinguagemListener extends ParseTreeListener {
 	 */
 	void exitBloco(MinhaLinguagemParser.BlocoContext ctx);
 	/**
-	 * Enter a parse tree produced by the {@code Numero}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Enter a parse tree produced by {@link MinhaLinguagemParser#expressao}.
 	 * @param ctx the parse tree
 	 */
-	void enterNumero(MinhaLinguagemParser.NumeroContext ctx);
+	void enterExpressao(MinhaLinguagemParser.ExpressaoContext ctx);
 	/**
-	 * Exit a parse tree produced by the {@code Numero}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Exit a parse tree produced by {@link MinhaLinguagemParser#expressao}.
 	 * @param ctx the parse tree
 	 */
-	void exitNumero(MinhaLinguagemParser.NumeroContext ctx);
+	void exitExpressao(MinhaLinguagemParser.ExpressaoContext ctx);
 	/**
-	 * Enter a parse tree produced by the {@code Variavel}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Enter a parse tree produced by {@link MinhaLinguagemParser#termo}.
 	 * @param ctx the parse tree
 	 */
-	void enterVariavel(MinhaLinguagemParser.VariavelContext ctx);
+	void enterTermo(MinhaLinguagemParser.TermoContext ctx);
 	/**
-	 * Exit a parse tree produced by the {@code Variavel}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Exit a parse tree produced by {@link MinhaLinguagemParser#termo}.
 	 * @param ctx the parse tree
 	 */
-	void exitVariavel(MinhaLinguagemParser.VariavelContext ctx);
+	void exitTermo(MinhaLinguagemParser.TermoContext ctx);
 	/**
-	 * Enter a parse tree produced by the {@code Parenteses}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Enter a parse tree produced by {@link MinhaLinguagemParser#fator}.
 	 * @param ctx the parse tree
 	 */
-	void enterParenteses(MinhaLinguagemParser.ParentesesContext ctx);
+	void enterFator(MinhaLinguagemParser.FatorContext ctx);
 	/**
-	 * Exit a parse tree produced by the {@code Parenteses}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Exit a parse tree produced by {@link MinhaLinguagemParser#fator}.
 	 * @param ctx the parse tree
 	 */
-	void exitParenteses(MinhaLinguagemParser.ParentesesContext ctx);
-	/**
-	 * Enter a parse tree produced by the {@code MulDiv}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 */
-	void enterMulDiv(MinhaLinguagemParser.MulDivContext ctx);
-	/**
-	 * Exit a parse tree produced by the {@code MulDiv}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 */
-	void exitMulDiv(MinhaLinguagemParser.MulDivContext ctx);
-	/**
-	 * Enter a parse tree produced by the {@code AddSub}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 */
-	void enterAddSub(MinhaLinguagemParser.AddSubContext ctx);
-	/**
-	 * Exit a parse tree produced by the {@code AddSub}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 */
-	void exitAddSub(MinhaLinguagemParser.AddSubContext ctx);
-	/**
-	 * Enter a parse tree produced by the {@code Texto}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 */
-	void enterTexto(MinhaLinguagemParser.TextoContext ctx);
-	/**
-	 * Exit a parse tree produced by the {@code Texto}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 */
-	void exitTexto(MinhaLinguagemParser.TextoContext ctx);
+	void exitFator(MinhaLinguagemParser.FatorContext ctx);
 }
