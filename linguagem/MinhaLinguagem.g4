@@ -35,13 +35,15 @@ escrita : 'printf' '(' expressao ')' ';' ;
 
 bloco : '{' (comando)* '}' ;
 
-expressao
-    : expressao ('*' | '/') expressao    #MulDiv
-    | expressao ('+' | '-') expressao    #AddSub
-    | '(' expressao ')'                  #Parenteses
-    | NUMERO                             #Numero
-    | ID                                 #Variavel
-    | STRING                             #Texto
+expressao : termo (('+' | '-') termo)* ;
+
+termo : fator (('*' | '/') fator)* ;
+
+fator
+    : '(' expressao ')'
+    | NUMERO
+    | ID
+    | STRING
     ;
 
 
