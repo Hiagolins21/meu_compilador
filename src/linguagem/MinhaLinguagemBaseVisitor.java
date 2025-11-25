@@ -111,40 +111,19 @@ public class MinhaLinguagemBaseVisitor<T> extends AbstractParseTreeVisitor<T> im
 	 * <p>The default implementation returns the result of calling
 	 * {@link #visitChildren} on {@code ctx}.</p>
 	 */
-	@Override public T visitNumero(MinhaLinguagemParser.NumeroContext ctx) { return visitChildren(ctx); }
+	@Override public T visitExpressao(MinhaLinguagemParser.ExpressaoContext ctx) { return visitChildren(ctx); }
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>The default implementation returns the result of calling
 	 * {@link #visitChildren} on {@code ctx}.</p>
 	 */
-	@Override public T visitVariavel(MinhaLinguagemParser.VariavelContext ctx) { return visitChildren(ctx); }
+	@Override public T visitTermo(MinhaLinguagemParser.TermoContext ctx) { return visitChildren(ctx); }
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>The default implementation returns the result of calling
 	 * {@link #visitChildren} on {@code ctx}.</p>
 	 */
-	@Override public T visitParenteses(MinhaLinguagemParser.ParentesesContext ctx) { return visitChildren(ctx); }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation returns the result of calling
-	 * {@link #visitChildren} on {@code ctx}.</p>
-	 */
-	@Override public T visitMulDiv(MinhaLinguagemParser.MulDivContext ctx) { return visitChildren(ctx); }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation returns the result of calling
-	 * {@link #visitChildren} on {@code ctx}.</p>
-	 */
-	@Override public T visitAddSub(MinhaLinguagemParser.AddSubContext ctx) { return visitChildren(ctx); }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation returns the result of calling
-	 * {@link #visitChildren} on {@code ctx}.</p>
-	 */
-	@Override public T visitTexto(MinhaLinguagemParser.TextoContext ctx) { return visitChildren(ctx); }
+	@Override public T visitFator(MinhaLinguagemParser.FatorContext ctx) { return visitChildren(ctx); }
 }
