@@ -91,45 +91,21 @@ public interface MinhaLinguagemVisitor<T> extends ParseTreeVisitor<T> {
 	 */
 	T visitBloco(MinhaLinguagemParser.BlocoContext ctx);
 	/**
-	 * Visit a parse tree produced by the {@code Numero}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Visit a parse tree produced by {@link MinhaLinguagemParser#expressao}.
 	 * @param ctx the parse tree
 	 * @return the visitor result
 	 */
-	T visitNumero(MinhaLinguagemParser.NumeroContext ctx);
+	T visitExpressao(MinhaLinguagemParser.ExpressaoContext ctx);
 	/**
-	 * Visit a parse tree produced by the {@code Variavel}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Visit a parse tree produced by {@link MinhaLinguagemParser#termo}.
 	 * @param ctx the parse tree
 	 * @return the visitor result
 	 */
-	T visitVariavel(MinhaLinguagemParser.VariavelContext ctx);
+	T visitTermo(MinhaLinguagemParser.TermoContext ctx);
 	/**
-	 * Visit a parse tree produced by the {@code Parenteses}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
+	 * Visit a parse tree produced by {@link MinhaLinguagemParser#fator}.
 	 * @param ctx the parse tree
 	 * @return the visitor result
 	 */
-	T visitParenteses(MinhaLinguagemParser.ParentesesContext ctx);
-	/**
-	 * Visit a parse tree produced by the {@code MulDiv}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 * @return the visitor result
-	 */
-	T visitMulDiv(MinhaLinguagemParser.MulDivContext ctx);
-	/**
-	 * Visit a parse tree produced by the {@code AddSub}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 * @return the visitor result
-	 */
-	T visitAddSub(MinhaLinguagemParser.AddSubContext ctx);
-	/**
-	 * Visit a parse tree produced by the {@code Texto}
-	 * labeled alternative in {@link MinhaLinguagemParser#expressao}.
-	 * @param ctx the parse tree
-	 * @return the visitor result
-	 */
-	T visitTexto(MinhaLinguagemParser.TextoContext ctx);
+	T visitFator(MinhaLinguagemParser.FatorContext ctx);
 }
