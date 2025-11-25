@@ -175,73 +175,37 @@ public class MinhaLinguagemBaseListener implements MinhaLinguagemListener {
 	 *
 	 * <p>The default implementation does nothing.</p>
 	 */
-	@Override public void enterNumero(MinhaLinguagemParser.NumeroContext ctx) { }
+	@Override public void enterExpressao(MinhaLinguagemParser.ExpressaoContext ctx) { }
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>The default implementation does nothing.</p>
 	 */
-	@Override public void exitNumero(MinhaLinguagemParser.NumeroContext ctx) { }
+	@Override public void exitExpressao(MinhaLinguagemParser.ExpressaoContext ctx) { }
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>The default implementation does nothing.</p>
 	 */
-	@Override public void enterVariavel(MinhaLinguagemParser.VariavelContext ctx) { }
+	@Override public void enterTermo(MinhaLinguagemParser.TermoContext ctx) { }
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>The default implementation does nothing.</p>
 	 */
-	@Override public void exitVariavel(MinhaLinguagemParser.VariavelContext ctx) { }
+	@Override public void exitTermo(MinhaLinguagemParser.TermoContext ctx) { }
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>The default implementation does nothing.</p>
 	 */
-	@Override public void enterParenteses(MinhaLinguagemParser.ParentesesContext ctx) { }
+	@Override public void enterFator(MinhaLinguagemParser.FatorContext ctx) { }
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>The default implementation does nothing.</p>
 	 */
-	@Override public void exitParenteses(MinhaLinguagemParser.ParentesesContext ctx) { }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation does nothing.</p>
-	 */
-	@Override public void enterMulDiv(MinhaLinguagemParser.MulDivContext ctx) { }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation does nothing.</p>
-	 */
-	@Override public void exitMulDiv(MinhaLinguagemParser.MulDivContext ctx) { }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation does nothing.</p>
-	 */
-	@Override public void enterAddSub(MinhaLinguagemParser.AddSubContext ctx) { }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation does nothing.</p>
-	 */
-	@Override public void exitAddSub(MinhaLinguagemParser.AddSubContext ctx) { }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation does nothing.</p>
-	 */
-	@Override public void enterTexto(MinhaLinguagemParser.TextoContext ctx) { }
-	/**
-	 * {@inheritDoc}
-	 *
-	 * <p>The default implementation does nothing.</p>
-	 */
-	@Override public void exitTexto(MinhaLinguagemParser.TextoContext ctx) { }
+	@Override public void exitFator(MinhaLinguagemParser.FatorContext ctx) { }
 
 	/**
 	 * {@inheritDoc}
